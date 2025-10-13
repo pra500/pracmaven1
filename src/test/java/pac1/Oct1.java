@@ -16,6 +16,7 @@ public class Oct1 {
         Set<Integer> set2=new TreeSet<Integer>();
 
 
+
         for(int i=0;i<=arr.length-1;i++)
         {
 
@@ -55,6 +56,9 @@ public class Oct1 {
 
 
 //convert list to set set to list
+
+
+
 
 
 
