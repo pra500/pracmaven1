@@ -10,6 +10,8 @@ public class Oct1 {
 //remove duplicates from an array
 
 
+        
+
         int[] arr={1, 7, 7, 8, 8, 9};
 
         Set<Integer> set1=new TreeSet<Integer>();
